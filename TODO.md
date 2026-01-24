@@ -1,0 +1,2 @@
+- Update styles.scss: Add breakpoint variables (sm, md, lg, xl) and basic responsive utilities.
+- Update generate-workout.component.html: Remove inline height style, change card class to responsive width (w-100 w-md-75 w-lg-50), adjust container to use min-height for flexibility.

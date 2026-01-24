@@ -1,1 +1,23 @@
 /* You can add global styles to this file, and also import other style files */
+
+// Breakpoint variables for responsiveness
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px,
+);
+
+// Responsive utilities
+@media (max-width: map-get($grid-breakpoints, sm)) {
+  .d-flex {
+    flex-direction: column;
+  }
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+}
