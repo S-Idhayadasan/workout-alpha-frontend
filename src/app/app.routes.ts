@@ -13,6 +13,7 @@ export const routes: Routes = [
             (m) => m.WorkoutGenerationModule,
           ),
       },
+      { path: '', redirectTo: 'generate', pathMatch: 'full' },
     ],
   },
 ];
