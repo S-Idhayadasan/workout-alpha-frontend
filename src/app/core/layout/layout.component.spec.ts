@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { GenerateWorkoutComponent } from './generate-workout.component';
+import { LayoutComponent } from './layout.component';
 
-describe('GenerateWorkoutComponent', () => {
-  let component: GenerateWorkoutComponent;
-  let fixture: ComponentFixture<GenerateWorkoutComponent>;
+describe('LayoutComponent', () => {
+  let component: LayoutComponent;
+  let fixture: ComponentFixture<LayoutComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [GenerateWorkoutComponent]
+      imports: [LayoutComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(GenerateWorkoutComponent);
+    fixture = TestBed.createComponent(LayoutComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
