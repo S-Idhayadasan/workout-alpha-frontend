@@ -1,1 +1,18 @@
-
+<div class="sidebar">
+  <div>
+    <h3>Bodyknot</h3>
+  </div>
+  <div
+    *ngFor="let item of LsideItems"
+    class="d-flex w-100 justify-content-start ps-4"
+  >
+    <li>
+      <a [routerLink]="item.routerLink">
+        <span
+          ><span class="me-2"><i [ngClass]="item.icon"></i></span
+          >{{ item.name }}</span
+        >
+      </a>
+    </li>
+  </div>
+</div>

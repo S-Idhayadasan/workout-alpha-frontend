@@ -1,47 +1,59 @@
-<div
-  class="container d-flex justify-content-center align-items-center"
-  style="min-height: 100vh"
->
-  <p-card class="d-flex w-100 w-md-75 w-lg-50 h-auto" header="Generate Workout">
-    <form [formGroup]="userDetailForm" class="d-flex flex-column gap-4">
-      <input
-        pInputText
-        type="text"
-        id="availableTime"
-        placeholder="Available Time"
-        formControlName="availableTime"
-      />
-      <input
-        pInputText
-        type="text"
-        id="equipment"
-        placeholder="Available Equipment"
-        formControlName="equipment"
-      />
-      <input
-        pInputText
-        type="text"
-        id="fatigueLevel"
-        placeholder="Fatigue Level"
-        formControlName="fatigueLevel"
-      />
-      <input
-        pInputText
-        type="text"
-        id="healthCondition"
-        placeholder="Health Condotions"
-        formControlName="healthCondition"
-      />
-      <textarea
-        rows="5"
-        cols="30"
-        pTextarea
-        id="additionalNotes"
-        placeholder="Additional Notes"
-        formControlName="additionalNotes"
-      ></textarea>
+<div class="container" style="min-height: 100vh">
+  <div
+    *ngIf="!showDetail"
+    class="d-flex justify-content-center align-items-center"
+  >
+    <p-card class="d-flex h-auto" header="Generate Workout">
+      <form [formGroup]="userDetailForm" class="d-flex flex-column gap-4">
+        <input
+          pInputText
+          type="text"
+          id="availableTime"
+          placeholder="Available Time"
+          formControlName="availableTime"
+        />
+        <input
+          pInputText
+          type="text"
+          id="equipment"
+          placeholder="Available Equipment"
+          formControlName="equipment"
+        />
+        <input
+          pInputText
+          type="text"
+          id="fatigueLevel"
+          placeholder="Fatigue Level"
+          formControlName="fatigueLevel"
+        />
+        <input
+          pInputText
+          type="text"
+          id="healthCondition"
+          placeholder="Health Conditions"
+          formControlName="healthCondition"
+        />
+        <textarea
+          rows="5"
+          cols="30"
+          pTextarea
+          id="additionalNotes"
+          placeholder="Additional Notes"
+          formControlName="additionalNotes"
+        ></textarea>
 
-      <p-button (onClick)="submitForm()" label="Submit" />
-    </form>
-  </p-card>
+        <div class="button-container">
+          <p-button
+            class="btn-primary"
+            (onClick)="submitForm()"
+            label="Generate"
+          />
+        </div>
+      </form>
+    </p-card>
+  </div>
+
+  <div *ngIf="showDetail">
+    <app-request-detail [userRequest]="workoutReqObj"></app-request-detail>
+  </div>
 </div>

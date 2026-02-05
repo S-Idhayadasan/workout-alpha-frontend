@@ -41,6 +41,7 @@ import { TextareaModule } from 'primeng/textarea';
 import { TabsModule } from 'primeng/tabs';
 import { MenuModule } from 'primeng/menu';
 import { ChipModule } from 'primeng/chip';
+import { PanelModule } from 'primeng/panel';
 
 @NgModule({
   declarations: [],
@@ -84,6 +85,7 @@ import { ChipModule } from 'primeng/chip';
     SelectModule,
     DatePickerModule,
     InplaceModule,
+    PanelModule,
     ScrollPanelModule,
     ToolbarModule,
     AccordionModule,
