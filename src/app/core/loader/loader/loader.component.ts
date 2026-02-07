@@ -5,9 +5,10 @@ import { LoaderService } from '../loader.service';
 
 @Component({
   selector: 'app-loader',
+  standalone: true,
   imports: [CommonModule, ProgressSpinnerModule],
   templateUrl: './loader.component.html',
-  styleUrl: './loader.component.scss',
+  styleUrls: ['./loader.component.scss'],
 })
 export class LoaderComponent {
   constructor(public loader: LoaderService) {}

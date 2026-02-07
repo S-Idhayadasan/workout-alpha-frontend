@@ -1,0 +1,94 @@
+<div class="d-flex justify-content-center align-items-center vh-100">
+  <div
+    class="h-100 w-50 d-flex justify-content-center align-items-center flex-colum"
+    style="background-color: black"
+  >
+    <h1 style="color: #06923e; font-size: 130px">Bodyknot</h1>
+  </div>
+  <div class="w-50 d-flex justify-content-center">
+    <p-card
+      header="Login Form"
+      class="w-100"
+      [style]="{ 'max-width': '400px' }"
+    >
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="p-fluid">
+        <!-- Username -->
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input
+            type="text"
+            pInputText
+            formControlName="username"
+            class="form-control"
+            placeholder="Enter username"
+          />
+
+          <small
+            class="text-danger"
+            *ngIf="f['username'].touched && f['username'].errors"
+          >
+            <span *ngIf="f['username'].errors['required']">
+              Username is required
+            </span>
+
+            <span *ngIf="f['username'].errors['minlength']">
+              Minimum 3 characters required
+            </span>
+          </small>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input
+            type="email"
+            pInputText
+            formControlName="email"
+            class="form-control"
+            placeholder="Enter email"
+          />
+
+          <small
+            class="text-danger"
+            *ngIf="f['email'].touched && f['email'].errors"
+          >
+            <span *ngIf="f['email'].errors['required']">
+              Email is required
+            </span>
+
+            <span *ngIf="f['email'].errors['email']"> Invalid email </span>
+          </small>
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <p-password
+            formControlName="password"
+            [toggleMask]="true"
+            [feedback]="false"
+            placeholder="Enter password"
+            styleClass="w-100"
+          >
+          </p-password>
+
+          <small
+            class="text-danger"
+            *ngIf="f['password'].touched && f['password'].errors"
+          >
+            <span *ngIf="f['password'].errors['required']">
+              password is required
+            </span>
+
+            <span *ngIf="f['password'].errors['minlength']">
+              Minimum 6 characters required
+            </span>
+          </small>
+        </div>
+
+        <!-- Submit -->
+        <button pButton type="submit" class="w-50">Login</button>
+      </form>
+    </p-card>
+  </div>
+</div>

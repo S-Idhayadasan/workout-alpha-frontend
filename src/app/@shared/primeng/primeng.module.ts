@@ -94,6 +94,9 @@ import { PanelModule } from 'primeng/panel';
     TabsModule,
     MenuModule,
     ChipModule,
+    PasswordModule,
+    ButtonModule,
+    CardModule,
   ],
   imports: [CommonModule],
 })
