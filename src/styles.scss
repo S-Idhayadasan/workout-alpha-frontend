@@ -55,3 +55,20 @@ a {
 tbody {
   background-color: #dbdbdb !important;
 }
+
+.icon-container {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.primary {
+  color: #06923e;
+}

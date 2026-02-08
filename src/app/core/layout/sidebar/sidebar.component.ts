@@ -15,5 +15,10 @@ export class SidebarComponent {
       routerLink: 'generate',
       icon: 'pi pi-book',
     },
+    {
+      name: 'Workout Session',
+      routerLink: 'workout-session',
+      icon: '/assets/icons/dumbell.png',
+    },
   ];
 }
